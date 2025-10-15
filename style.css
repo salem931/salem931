@@ -25,6 +25,15 @@ p {
   margin-top: 0;
 }
 
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
 .courses {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -54,3 +63,15 @@ footer {
   color: #8b949e;
   font-size: 0.9em;
 }
+
+pre {
+  background: #161b22;
+  color: #c9d1d9;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-family: "Consolas", monospace;
+  line-height: 1.4;
+}
+
+
